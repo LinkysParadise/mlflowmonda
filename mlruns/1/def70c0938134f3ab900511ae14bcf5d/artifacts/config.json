@@ -1,0 +1,8 @@
+{
+  "name": "H3_emojis_translate",
+  "do_lemmatize": false,
+  "drop_stopwords": false,
+  "keep_emojis": true,
+  "keep_punct": true,
+  "do_normalize_elong": false
+}

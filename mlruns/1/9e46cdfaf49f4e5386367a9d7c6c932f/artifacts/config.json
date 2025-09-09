@@ -1,0 +1,8 @@
+{
+  "name": "H2_stopwords_drop",
+  "do_lemmatize": false,
+  "drop_stopwords": true,
+  "keep_emojis": false,
+  "keep_punct": true,
+  "do_normalize_elong": false
+}

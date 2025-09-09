@@ -1,0 +1,5 @@
+config,f1_macro,accuracy,precision_macro,recall_macro,latency_mean_s,latency_std_s,name
+"{'name': 'B_baseline', 'do_lemmatize': False, 'drop_stopwords': False, 'keep_emojis': False, 'keep_punct': True, 'do_normalize_elong': False}",0.7970761178108087,0.797115625,0.797347186735073,0.797115625,0.00021824399497745616,7.289554435670218e-05,B_baseline
+"{'name': 'H1_lemmatize_on', 'do_lemmatize': True, 'drop_stopwords': False, 'keep_emojis': False, 'keep_punct': True, 'do_normalize_elong': False}",0.79388283614537,0.79391875,0.7941237424835614,0.79391875,0.00020572439497755114,5.016341824671981e-05,H1_lemmatize_on
+"{'name': 'H2_stopwords_drop', 'do_lemmatize': False, 'drop_stopwords': True, 'keep_emojis': False, 'keep_punct': True, 'do_normalize_elong': False}",0.7739208178664931,0.774078125,0.7748430742672289,0.774078125,0.0001988003600763477,4.099970904486439e-05,H2_stopwords_drop
+"{'name': 'H3_emojis_translate', 'do_lemmatize': False, 'drop_stopwords': False, 'keep_emojis': True, 'keep_punct': True, 'do_normalize_elong': False}",0.7958047220288993,0.79584375,0.796070102254751,0.79584375,0.00021223209996605873,4.529128998289909e-05,H3_emojis_translate

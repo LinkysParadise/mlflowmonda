@@ -1,0 +1,8 @@
+{
+  "name": "H4_punct_drop",
+  "do_lemmatize": false,
+  "drop_stopwords": false,
+  "keep_emojis": false,
+  "keep_punct": false,
+  "do_normalize_elong": false
+}
